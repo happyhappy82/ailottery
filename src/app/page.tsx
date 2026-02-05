@@ -1,6 +1,7 @@
 "use client";
 
 import Header from "@/components/layout/Header";
+import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
 import DrawCountdown from "@/components/lotto/DrawCountdown";
 import LatestDrawResult from "@/components/lotto/LatestDrawResult";
@@ -24,6 +25,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 pb-24">
       <Header />
+      <Navigation />
 
       {/* Draw info section */}
       <section className="container mx-auto px-4 py-6">
